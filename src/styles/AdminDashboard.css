@@ -1,0 +1,55 @@
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+}
+
+.admin-title {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.admin-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+
+.admin-kpi-card {
+  background: var(--color-surface-alt);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-xl);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--color-primary);
+}
+
+.admin-kpi-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--color-secondary-dark);
+  border-radius: var(--radius-sm);
+}
+
+.admin-kpi-text {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+}
+
+.admin-kpi-value {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-left: 8px;
+}

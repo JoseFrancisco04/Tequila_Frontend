@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import './buttons.css';
+@import './forms.css';
+
+:root {
+  /* Colors - Herencia Ágave & Ámbar */
+  --color-primary: #1b3b36; /* Deep Agave Green */
+  --color-primary-dark: #032521;
+  --color-primary-light: #2d4c47;
+  
+  --color-secondary: #d4af37; /* Reposado Gold */
+  --color-secondary-dark: #735c00;
+  --color-secondary-light: #fed65b;
+  
+  --color-amber-accent: #e8a845;
+  
+  --color-background: #faf9f7; /* Light Cream */
+  --color-surface: #fcfbf9;
+  --color-surface-alt: #f5f4ef;
+  
+  --color-text-primary: #1a1c1b;
+  --color-text-secondary: #414846;
+  --color-text-inverse: #ffffff;
+  
+  /* Typography */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Outfit', sans-serif;
+  
+  /* Spacing */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 64px;
+  
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-ambient: 0 8px 32px rgba(27, 59, 54, 0.08);
+  --shadow-hover: 0 16px 48px rgba(27, 59, 54, 0.12);
+  --glass-blur: blur(16px);
+  --glass-bg: rgba(250, 249, 247, 0.6);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-primary);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-secondary);
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--shadow-ambient);
+}
+
+/* Common Layout Utilities */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.page-transition {
+  animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
